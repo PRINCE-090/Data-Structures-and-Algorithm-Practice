@@ -329,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0048-rotate-image](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0062-unique-paths) |
+| [0067-add-binary](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0189-rotate-array) |
@@ -404,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0029-divide-two-integers) |
+| [0067-add-binary](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0136-single-number) |
@@ -515,6 +517,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0054-spiral-matrix) |
+| [0067-add-binary](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0067-add-binary) |
 | [0657-robot-return-to-origin](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0657-robot-return-to-origin) |
 | [0735-asteroid-collision](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0735-asteroid-collision) |
 | [0867-transpose-matrix](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0867-transpose-matrix) |
@@ -707,6 +710,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0022-generate-parentheses](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0022-generate-parentheses) |
 | [0044-wildcard-matching](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0044-wildcard-matching) |
 | [0058-length-of-last-word](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0058-length-of-last-word) |
+| [0067-add-binary](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0079-word-search) |
