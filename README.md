@@ -380,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0355-design-twitter](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0355-design-twitter) |
 | [0424-longest-repeating-character-replacement](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0451-sort-characters-by-frequency) |
+| [0460-lfu-cache](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0460-lfu-cache) |
 | [0496-next-greater-element-i](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0496-next-greater-element-i) |
 | [0523-continuous-subarray-sum](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0560-subarray-sum-equals-k) |
@@ -621,6 +622,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0303-range-sum-query-immutable](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0303-range-sum-query-immutable) |
 | [0355-design-twitter](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0355-design-twitter) |
 | [0449-serialize-and-deserialize-bst](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0449-serialize-and-deserialize-bst) |
+| [0460-lfu-cache](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0460-lfu-cache) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0901-online-stock-span](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/1352-product-of-the-last-k-numbers) |
@@ -665,6 +667,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0237-delete-node-in-a-linked-list](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0328-odd-even-linked-list) |
 | [0355-design-twitter](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0355-design-twitter) |
+| [0460-lfu-cache](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0460-lfu-cache) |
 | [0876-middle-of-the-linked-list](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0876-middle-of-the-linked-list) |
 | [1472-design-browser-history](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/1472-design-browser-history) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -1096,6 +1099,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0146-lru-cache) |
+| [0460-lfu-cache](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0460-lfu-cache) |
 | [1472-design-browser-history](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/1472-design-browser-history) |
 ## Quickselect
 |  |
