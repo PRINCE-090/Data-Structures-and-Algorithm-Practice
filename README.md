@@ -186,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0704-binary-search](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1201-ugly-number-iii](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/1201-ugly-number-iii) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/1539-kth-missing-positive-number) |
@@ -342,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0509-fibonacci-number](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0523-continuous-subarray-sum) |
 | [0877-stone-game](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0877-stone-game) |
+| [1201-ugly-number-iii](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/1201-ugly-number-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/1248-count-number-of-nice-subarrays) |
 | [1352-product-of-the-last-k-numbers](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -1128,6 +1130,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/1201-ugly-number-iii) |
 ## DP on Trees
 |  |
 | ------- |
@@ -1179,6 +1182,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0204-count-primes) |
+| [1201-ugly-number-iii](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Primality Test
 |  |
@@ -1208,4 +1212,20 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/3934-smallest-unique-subarray) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
