@@ -1,30 +1,27 @@
 class Solution {
   public:
-    vector<int> topoSort(int V, vector<vector<int>>& edges) {
-        vector<vector<int>>adj(V);
-        for(auto it : edges){
-            adj[it[0]].push_back(it[1]);
-        }
-        vector<int>indegree(V,0);
-        for(int i = 0;i<V;i++){
+    vector<int> topoSort(vector<vector<int>>& adj) {
+        int v = adj.size();
+        vector<int>indegree(v,0);
+        for(int i = 0;i<v;i++){
             for(auto it : adj[i]){
                 indegree[it]++;
             }
         }
         queue<int>q;
-        for(int i = 0;i<V;i++){
+        vector<int>topo;
+        for(int i = 0;i<indegree.size();i++){
             if(indegree[i] == 0){
                 q.push(i);
             }
         }
-        vector<int>topo;
+        if(q.empty()) return topo;
         while(!q.empty()){
             int node = q.front();
             q.pop();
             topo.push_back(node);
             for(auto it : adj[node]){
                 indegree[it]--;
-                
                 if(indegree[it] == 0){
                     q.push(it);
                 }
