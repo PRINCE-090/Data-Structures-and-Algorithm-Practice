@@ -1,12 +1,13 @@
 class Solution {
   public:
-    bool isPossible(int n, vector<pair<int, int>>& pre) {
+    bool prerequisiteTasks(int n, vector<vector<int>>& pre) {
         vector<vector<int>>adj(n);
-        for(auto [u,v] : pre){
-            adj[v].push_back(u);
+        for(auto it : pre){
+            adj[it[1]].push_back(it[0]);
         }
-        queue<int>q;
         vector<int>indegree(n,0);
+        queue<int>q;
+        vector<int>topo;
         for(int i = 0;i<n;i++){
             for(auto it : adj[i]){
                 indegree[it]++;
@@ -17,15 +18,14 @@ class Solution {
                 q.push(i);
             }
         }
-        vector<int>topo;
         if(q.empty()) return false;
         while(!q.empty()){
             int node = q.front();
-            topo.push_back(node);
             q.pop();
-            
+            topo.push_back(node);
             for(auto it : adj[node]){
                 indegree[it]--;
+                
                 if(indegree[it] == 0){
                     q.push(it);
                 }
