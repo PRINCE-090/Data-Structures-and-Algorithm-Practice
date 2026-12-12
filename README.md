@@ -1247,4 +1247,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/1201-ugly-number-iii) |
+## Database
+|  |
+| ------- |
+| [0182-duplicate-emails](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0182-duplicate-emails) |
 <!---LeetCode Topics End-->
