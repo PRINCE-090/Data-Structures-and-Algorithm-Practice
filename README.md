@@ -164,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3693-climbing-stairs-ii](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/3693-climbing-stairs-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3914-minimum-operations-to-make-array-non-decreasing](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/3914-minimum-operations-to-make-array-non-decreasing) |
 | [3934-smallest-unique-subarray](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/3934-smallest-unique-subarray) |
 ## Binary Search
 |  |
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3914-minimum-operations-to-make-array-non-decreasing](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/3914-minimum-operations-to-make-array-non-decreasing) |
 ## Sliding Window
 |  |
 | ------- |
