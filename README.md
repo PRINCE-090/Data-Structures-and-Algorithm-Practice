@@ -1257,4 +1257,5 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0182-duplicate-emails](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0182-duplicate-emails) |
+| [1045-customers-who-bought-all-products](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/1045-customers-who-bought-all-products) |
 <!---LeetCode Topics End-->
