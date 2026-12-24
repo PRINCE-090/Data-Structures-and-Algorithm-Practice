@@ -354,6 +354,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0231-power-of-two](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0268-missing-number) |
 | [0282-expression-add-operators](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0282-expression-add-operators) |
+| [0319-bulb-switcher](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0368-largest-divisible-subset) |
 | [0509-fibonacci-number](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0523-continuous-subarray-sum) |
@@ -1268,4 +1269,8 @@ A collection of LeetCode questions to ace the coding interview!
 | [0182-duplicate-emails](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0182-duplicate-emails) |
 | [0577-employee-bonus](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0577-employee-bonus) |
 | [1045-customers-who-bought-all-products](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/1045-customers-who-bought-all-products) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
