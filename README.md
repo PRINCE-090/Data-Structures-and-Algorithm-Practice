@@ -1272,6 +1272,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0182-duplicate-emails](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0182-duplicate-emails) |
 | [0577-employee-bonus](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0577-employee-bonus) |
+| [0596-classes-with-at-least-5-students](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/0596-classes-with-at-least-5-students) |
 | [1045-customers-who-bought-all-products](https://github.com/PRINCE-090/Data-Structures-and-Algorithm-Practice/tree/master/1045-customers-who-bought-all-products) |
 ## Brainteaser
 |  |
